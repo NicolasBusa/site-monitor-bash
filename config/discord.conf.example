@@ -1,0 +1,15 @@
+# Discord Webhook Configuration
+# ==============================
+# Copie este arquivo para discord.conf e preencha com sua URL:
+#   cp discord.conf.example discord.conf
+#
+# Para obter um Webhook URL:
+# 1. Abra o Discord e vá até o servidor desejado
+# 2. Clique com botão direito no canal → Editar Canal
+# 3. Vá em Integrações → Webhooks → Novo Webhook
+# 4. Copie a URL do Webhook
+#
+# ATENÇÃO: NÃO compartilhe discord.conf com sua URL real!
+#          Adicione-o ao .gitignore se usar Git.
+# ==============================
+WEBHOOK_URL="https://discord.com/api/webhooks/SEU_WEBHOOK_AQUI"

@@ -1,0 +1,22 @@
+# Discord webhook config (contém URL secreta)
+config/discord.conf
+
+# Relatórios gerados
+reports/
+
+# Diretórios do AG Kit
+.agents/
+
+# Plano de desenvolvimento
+site-monitor.md
+
+# Test server is now part of the repository tools
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
